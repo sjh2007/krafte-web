@@ -88,3 +88,11 @@ mark.g{background:#e3f6e7}
 @media(max-width:900px){.blist{display:block}.cats{display:none}.feat{display:block}.feat img{margin-bottom:16px}.bhead h1{font-size:34px}.bhead{padding:44px 24px 36px}}
 @media(max-width:600px){.grid{grid-template-columns:1fr}}
 
+
+/* interview-style article */
+.body h3{font-size:22px;line-height:1.45;font-weight:700;margin:44px 0 12px;scroll-margin-top:24px}
+.body strong{font-weight:700}
+.body hr{border:0;border-top:1px solid #e3e3e3;margin:48px 0}
+.body .links{margin:0 0 10px;font-weight:600}
+.body .links a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){.body h3{font-size:19px}}
